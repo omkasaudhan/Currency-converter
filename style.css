@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgba(129, 111, 47, 0.8);
+    min-height: 100vh;
+}
+.converter{
+    display: flex;
+    flex-direction: column;
+    min-height: 45vh;
+    width: 50vh;
+    border-radius: 1rem;
+    padding: 2rem;
+    background-color: white;
+}
+
+.form{
+    margin: 2rem 0 1rem 0;
+    font-size: 1.25rem;
+    
+}
+.form img{
+    max-width:2rem;
+}
+.converter button{
+     width: 100%;
+     border-radius: 0.5rem;
+     border:  1px solid gray;
+     background-color: rgb(230, 173, 68);
+     font-size: 1.25rem;
+     outline: none;
+     height: 3rem;
+     cursor: pointer;
+}
+.amount{
+    margin-top: 1rem;
+    font-size: 1.25rem;
+}
+.amount input{
+    border: 1px solid gray;
+    font-size: 1.25rem;
+    padding: 0 0 0 0.5rem;
+    width: 100%;
+    border-radius: 0.5rem;
+    outline: none;
+    height: 3rem;
+}
+.dropdown{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.dropdown select{
+     font-size: 1rem;
+     padding: 0 0 0 0.3rem;
+     height: 2rem;
+     border: none;
+     outline: none;
+}
+.name1 select{
+     width: 100%;
+     border-radius: 0.5rem;
+    
+}
+.name2 select{
+     width: 100%;
+     border-radius: 0.5rem;
+     
+}
+.name1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0.5rem;
+    padding: 0 0 0 0.3rem;
+    border-radius: 0.5rem;
+    width: 6rem;
+    border: 1px solid gray;
+}
+.name2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0.5rem;
+    padding: 0 0 0 0.3rem;
+    border-radius: 0.5rem;
+    width: 6rem;
+    border: 1px solid gray;
+}
+#current{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem 0 1rem 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+
+}
+
